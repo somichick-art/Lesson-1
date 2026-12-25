@@ -1,0 +1,19 @@
+void setup() {
+  size(600, 800);
+}
+
+int y = 400;
+int x = 300;
+int dx = 10;
+
+void draw() {
+  background(49, 94, 188);
+  fill(200, 200, 0);
+  circle(x, y, 50);
+
+  y = y + 5;
+  if (y > 800) y = 0;
+
+  x = x + dx;
+  if (x > 600 || x < 0) dx = -dx;
+}
